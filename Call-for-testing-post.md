@@ -3,9 +3,9 @@
 * [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-block/28337)
 * [ ] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
 
-## Call for testing: BLOCK
+## Call for testing: BLOCK (Unofficial)
 
-I would like to announce a call for testing for the BLOCK snap.  [BLOCK](https://web.archive.org/web/20031001175630/http://www.kusoge.net/download/block/block.htm) is a brick-breaking game by KENTA(22) that features a satisfying block-breaking experience including but not limited to flying block particles' physical emulation.  It is released in 2000 as Windows freeware and is brought to Linux via the [WINE compatibility layer](https://www.winehq.org/), the [Sommelier Core Scripts](https://github.com/snapcrafters/sommelier-core), and [Snaps](https://snapcraft.io/).
+I would like to announce a call for testing for the unofficial BLOCK snap.  [BLOCK](https://web.archive.org/web/20031001175630/http://www.kusoge.net/download/block/block.htm) is a brick-breaking game by KENTA(22) that features a satisfying block-breaking experience including but not limited to flying block particles' physical emulation.  It is released in 2000 as Windows freeware and is brought to Linux via the [WINE compatibility layer](https://www.winehq.org/), the [Sommelier Core Scripts](https://github.com/snapcrafters/sommelier-core), and [Snaps](https://snapcraft.io/).
 
 ![Screenshot of the Snapped Application](https://cdn.statically.io/gh/brlin-tw/block-snap/88a2b143/snap/local/screenshots/main-view.png "Screenshot of the Snapped Application")
 ![screenshot](https://cdn.statically.io/gh/brlin-tw/block-snap/f6531290/snap/local/screenshots/block-breaking-effects.png)
