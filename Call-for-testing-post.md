@@ -1,7 +1,7 @@
 ## Maintenance
 
 * [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-block/28337)
-* [ ] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
+* [x] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu/comments/s52emu/call_for_testing_block_unofficial/)
 
 ## Call for testing: BLOCK (Unofficial)
 
